@@ -37,125 +37,149 @@ DROP VIEW view_name;
 ```
 
 **Question 1**
---
--- Paste Question 1 here
+![alt text](image.png)
 
 ```sql
--- Paste your SQL code below for Question 1
+SELECT *
+FROM CUSTOMERS
+WHERE ADDRESS = 'Delhi'
+AND AGE < 30
+ORDER BY ID;
 ```
 
 **Output:**
-
-![Output1](output.png)
+![alt text](image-1.png)
 
 **Question 2**
----
--- Paste Question 2 here
+![alt text](image-2.png)
 
 ```sql
--- Paste your SQL code below for Question 2
+SELECT name, city
+FROM customer
+WHERE city IN (
+    SELECT city
+    FROM customer
+    WHERE id IN (3, 7)
+);
 ```
 
 **Output:**
-
-![Output2](output.png)
+![alt text](image-3.png)
 
 **Question 3**
----
--- Paste Question 3 here
+![alt text](image-4.png)
 
 ```sql
--- Paste your SQL code below for Question 3
+SELECT s.salesman_id, s.name
+FROM salesman s
+JOIN customer c
+ON s.salesman_id = c.salesman_id
+GROUP BY s.salesman_id, s.name
+HAVING COUNT(c.customer_id) > 1;
 ```
 
 **Output:**
-
-![Output3](output.png)
+![alt text](image-5.png)
 
 **Question 4**
----
--- Paste Question 4 here
+![alt text](image-6.png)
 
 ```sql
--- Paste your SQL code below for Question 4
+SELECT *
+FROM CUSTOMERS
+WHERE SALARY > 1500
+ORDER BY ID;
 ```
 
 **Output:**
+![alt text](image-7.png)
 
-![Output4](output.png)
 
 **Question 5**
----
--- Paste Question 5 here
+![alt text](image-8.png)
 
 ```sql
--- Paste your SQL code below for Question 5
+SELECT *
+FROM Grades g
+WHERE grade = (
+    SELECT MAX(grade)
+    FROM Grades
+    WHERE subject = g.subject
+);
 ```
 
 **Output:**
-
-![Output5](output.png)
+![alt text](image-9.png)
 
 **Question 6**
----
--- Paste Question 6 here
+![alt text](image-10.png)
 
 ```sql
--- Paste your SQL code below for Question 6
+SELECT *
+FROM CUSTOMERS
+WHERE AGE < 30
+ORDER BY ID;
 ```
 
 **Output:**
-
-![Output6](output.png)
+![alt text](image-11.png)
 
 **Question 7**
----
--- Paste Question 7 here
+![alt text](image-12.png)
 
 ```sql
--- Paste your SQL code below for Question 7
+SELECT *
+FROM Medications
+WHERE dosage = (SELECT MIN(dosage) FROM Medications);
 ```
 
 **Output:**
-
-![Output7](output.png)
+![alt text](image-13.png)
 
 **Question 8**
----
--- Paste Question 8 here
+![alt text](image-14.png)
 
 ```sql
--- Paste your SQL code below for Question 8
+SELECT *
+FROM CUSTOMERS
+WHERE SALARY > 4500
+ORDER BY ID;
 ```
 
 **Output:**
-
-![Output8](output.png)
+![alt text](image-15.png)
 
 **Question 9**
----
--- Paste Question 9 here
+![alt text](image-16.png)
 
 ```sql
--- Paste your SQL code below for Question 9
+SELECT ord_no, purch_amt, ord_date, customer_id, salesman_id
+FROM ORDERS
+WHERE purch_amt > (
+    SELECT AVG(purch_amt)
+    FROM ORDERS
+    WHERE ord_date = '2012-10-10'
+);
 ```
 
 **Output:**
-
-![Output9](output.png)
+![alt text](image-17.png)
 
 **Question 10**
----
--- Paste Question 10 here
+![alt text](image-18.png)
 
 ```sql
--- Paste your SQL code below for Question 10
+SELECT *
+FROM orders
+WHERE salesman_id IN (
+    SELECT salesman_id
+    FROM orders
+    WHERE customer_id = 3007
+);
 ```
 
 **Output:**
-
-![Output10](output.png)
-
+![alt text](image-19.png)
 
 ## RESULT
 Thus, the SQL queries to implement subqueries and views have been executed successfully.
