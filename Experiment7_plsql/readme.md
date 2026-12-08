@@ -37,6 +37,8 @@ END;
 **Expected Output:**  
 Greater number is: 80
 
+**Code:**
+
 ```sql
 DECLARE
     num1 NUMBER := 80;
@@ -50,6 +52,7 @@ BEGIN
 END;
 /
 ```
+**Output:**
 ![alt text](image-1.png)
 ---
 
@@ -64,6 +67,7 @@ END;
 **Expected Output:**  
 Sum of first 10 natural numbers is: 55
 
+**Code:**
 ```sql
 SET SERVEROUTPUT ON;
 
@@ -82,6 +86,7 @@ BEGIN
 END;
 /
 ```
+**Output:**
 ![alt text](image-2.png)
 
 ---
@@ -98,6 +103,7 @@ END;
 n = 7  
 Fibonacci sequence: 0, 1, 1, 2, 3, 5, 8
 
+**Code:**
 ```sql
 SET SERVEROUTPUT ON;
 
@@ -122,7 +128,8 @@ BEGIN
 END;
 /
 ```
-
+**Output:**
+![alt text](image-5.png)
 ---
 
 ## 4. Write a PL/SQL Program to display the number in Reverse Order
@@ -136,6 +143,7 @@ END;
 n = 1535  
 Reversed number is 5351
 
+**Code:**
 ```sql
 SET SERVEROUTPUT ON;
 
@@ -154,6 +162,7 @@ BEGIN
 END;
 /
 ```
+**Output:**
 ![alt text](image-3.png)
 ---
 
@@ -168,6 +177,7 @@ END;
 a = 10, b = 9, c = 15  
 Largest of three number is 15
 
+**Code:**
 ```sql
 SET SERVEROUTPUT ON;
 
@@ -188,6 +198,7 @@ BEGIN
 END;
 /
 ```
+**Output:**
 ![alt text](image-4.png)
 
 ## RESULT
