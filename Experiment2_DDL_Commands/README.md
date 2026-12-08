@@ -104,124 +104,146 @@ CREATE TABLE Table_Name (
 ```
 
 **Question 1**
---
--- Paste Question 1 here
+![alt text](image.png)
 
 ```sql
--- Paste your SQL code below for Question 1
+CREATE TABLE ProjectAssignments(
+    AssignmentID INTEGER PRIMARY KEY,
+    EmployeeID INTEGER,
+    ProjectID INTEGER,
+    AssignmentDate DATE NOT NULL,
+    FOREIGN KEY (EmployeeID) REFERENCES Employees(EmployeeID),
+    FOREIGN KEY (ProjectID) REFERENCES Projects(ProjectID)
+);
 ```
 
 **Output:**
-
-![Output1](output.png)
+![alt text](image-1.png)
 
 **Question 2**
----
--- Paste Question 2 here
+![alt text](image-2.png)
 
 ```sql
--- Paste your SQL code below for Question 2
+CREATE TABLE Department(
+    DepartmentID INTEGER PRIMARY KEY,
+    DepartmentName TEXT UNIQUE NOT NULL,
+    Location TEXT
+
+);
 ```
 
 **Output:**
-
-![Output2](output.png)
+![alt text](image-3.png)
 
 **Question 3**
----
--- Paste Question 3 here
+![alt text](image-4.png)
 
 ```sql
--- Paste your SQL code below for Question 3
+CREATE TABLE Employees(
+    EmployeeID INTEGER,
+    FirstName TEXT,
+    LastName TEXT,
+    HireDate DATE
+);
 ```
 
 **Output:**
-
-![Output3](output.png)
+![alt text](image-5.png)
 
 **Question 4**
----
--- Paste Question 4 here
+![alt text](image-6.png)
 
 ```sql
--- Paste your SQL code below for Question 4
+INSERT INTO Products (ProductID,Name,Category)
+VALUES(104,'Tablet','Electronics');
 ```
 
 **Output:**
-
-![Output4](output.png)
+![alt text](image-7.png)
 
 **Question 5**
----
--- Paste Question 5 here
+![alt text](image-8.png)
 
 ```sql
--- Paste your SQL code below for Question 5
+CREATE TABLE contacts(
+    contact_id INTEGER PRIMARY KEY,
+    first_name TEXT NOT NULL,
+    last_name TEXT NOT NULL,
+    email TEXT,
+    phone TEXT NOT NULL CHECK(LENGTH(phone)>=10)
+);
 ```
 
 **Output:**
+![alt text](image-9.png)
 
-![Output5](output.png)
 
 **Question 6**
----
--- Paste Question 6 here
+![alt text](image-10.png)
 
 ```sql
--- Paste your SQL code below for Question 6
+CREATE TABLE Shipments(
+    ShipmentID INTEGER PRIMARY KEY,
+    ShipmentDATE DATE,
+    SupplierID INTEGER,
+    OrderID INTEGER,
+    FOREIGN KEY (SupplierID) REFERENCES Suppliers(SupplierID),
+    FOREIGN KEY (OrderID) REFERENCES Orders(OrderID)
+);
 ```
 
 **Output:**
-
-![Output6](output.png)
+![alt text](image-11.png)
 
 **Question 7**
----
--- Paste Question 7 here
+![alt text](image-12.png)
 
 ```sql
--- Paste your SQL code below for Question 7
+INSERT INTO Employee(EmployeeID,Name,Department,Salary)
+SELECT EmployeeID,Name,Department,Salary
+FROM Former_employees;
 ```
 
 **Output:**
-
-![Output7](output.png)
+![alt text](image-13.png)
 
 **Question 8**
----
--- Paste Question 8 here
+![alt text](image-14.png)
 
 ```sql
--- Paste your SQL code below for Question 8
+INSERT INTO Student_details (RollNo,Name,Gender,Subject,MARKS)
+VALUES (205,'Olivia Green','F',NULL,NULL);
+INSERT INTO Student_details (RollNo,Name,Gender,Subject,MARKS)
+VALUES (207,'Liam Smith','M','Mathematics',85);
+INSERT INTO Student_details (RollNo,Name,Gender,Subject,MARKS)
+VALUES (208,'Sophia Johnson','F','Science',NULL);
 ```
 
 **Output:**
-
-![Output8](output.png)
+![alt text](image-15.png)
 
 **Question 9**
----
--- Paste Question 9 here
+![alt text](image-16.png)
 
 ```sql
--- Paste your SQL code below for Question 9
+ALTER TABLE Employees
+ADD COLUMN salary INTEGER CHECK (salary>0);
 ```
 
 **Output:**
-
-![Output9](output.png)
+![alt text](image-17.png)
 
 **Question 10**
----
--- Paste Question 10 here
+![alt text](image-18.png)
 
 ```sql
--- Paste your SQL code below for Question 10
+ALTER TABLE Companies RENAME COLUMN name TO first_name;
+ALTER TABLE Companies ADD COLUMN mobilenumber number;
+ALTER TABLE Companies ADD COLUMN DOB Date;
 ```
 
 **Output:**
-
-![Output10](output.png)
+![alt text](image-19.png)
 
 
 ## RESULT
