@@ -46,124 +46,125 @@ Used to retrieve records from a table.
 SELECT column1, column2 FROM table_name WHERE condition;
 ```
 **Question 1**
---
--- Paste Question 1 here
+![alt text](image.png)
 
 ```sql
--- Paste your SQL code below for Question 1
+UPDATE purchases
+SET per_unit_price = 25,
+    total_price = 25 * quantity
+WHERE purchase_date = '2022-08-15'
+  AND product_id = 12;
 ```
 
 **Output:**
+![alt text](image-1.png)
 
-![Output1](output.png)
 
 **Question 2**
----
--- Paste Question 2 here
+![alt text](image-2.png)
 
 ```sql
--- Paste your SQL code below for Question 2
+UPDATE suppliers
+SET supplier_name = 'A1 Suppliers'
+WHERE supplier_id = 8;
 ```
 
 **Output:**
-
-![Output2](output.png)
+![alt text](image-3.png)
 
 **Question 3**
----
--- Paste Question 3 here
+![alt text](image-4.png)
 
 ```sql
--- Paste your SQL code below for Question 3
+UPDATE EMPLOYEES
+SET EMAIL = 'not available',
+    COMMISSION_PCT = 0.55
+WHERE DEPARTMENT_ID = 110;
 ```
 
 **Output:**
-
-![Output3](output.png)
+![alt text](image-5.png)
 
 **Question 4**
----
--- Paste Question 4 here
+![alt text](image-6.png)
 
 ```sql
--- Paste your SQL code below for Question 4
+UPDATE Customer
+SET grade = 5
+WHERE city = 'Chennai';
 ```
 
 **Output:**
-
-![Output4](output.png)
+![alt text](image-7.png)
 
 **Question 5**
----
--- Paste Question 5 here
+![alt text](image-8.png)
 
 ```sql
--- Paste your SQL code below for Question 5
+UPDATE products
+SET category = 'Household'
+WHERE product_name LIKE '%Detergent%';
 ```
 
 **Output:**
-
-![Output5](output.png)
+![alt text](image-9.png)
 
 **Question 6**
----
--- Paste Question 6 here
+![alt text](image-10.png)
 
 ```sql
--- Paste your SQL code below for Question 6
+DELETE FROM customer
+WHERE GRADE <> 3;
 ```
 
 **Output:**
-
-![Output6](output.png)
+![alt text](image-11.png)
 
 **Question 7**
----
--- Paste Question 7 here
+![alt text](image-12.png)
 
 ```sql
--- Paste your SQL code below for Question 7
+DELETE FROM customer
+WHERE CUST_NAME LIKE '%Holmes%';
 ```
 
 **Output:**
-
-![Output7](output.png)
+![alt text](image-13.png)
 
 **Question 8**
----
--- Paste Question 8 here
+![alt text](image-14.png)
 
 ```sql
--- Paste your SQL code below for Question 8
+DELETE FROM customer
+WHERE GRADE = 2
+  AND CUST_NAME LIKE 'M%'
+  AND PAYMENT_AMT < 3000;
 ```
 
 **Output:**
-
-![Output8](output.png)
+![alt text](image-15.png)
 
 **Question 9**
----
--- Paste Question 9 here
+![alt text](image-19.png)
 
 ```sql
--- Paste your SQL code below for Question 9
+SELECT *
+FROM EmployeeInfo
+LIMIT 5 OFFSET 4;
 ```
 
 **Output:**
-
-![Output9](output.png)
+![alt text](image-20.png)
 
 **Question 10**
----
--- Paste Question 10 here
+![alt text](image-17.png)
 
 ```sql
--- Paste your SQL code below for Question 10
+DELETE FROM Doctors
+WHERE last_name IS NULL;
 ```
 
 **Output:**
-
-![Output10](output.png)
-
+![alt text](image-18.png)
 ## RESULT
 Thus, the SQL queries to implement DML commands have been executed successfully.
